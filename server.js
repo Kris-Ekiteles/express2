@@ -2,6 +2,7 @@
 const express = require('express');
 const app = express();
 const port = 3000;
+
 //middleware
 app.use(express.json());
 
@@ -19,3 +20,5 @@ app.get('/contact', (req, res) => {
 app.listen(port, () => {
   console.log(`server is running on http://localhost:${port}`);
 });
+// const hostname = "127.0.0.1";
+//const port = process.env.PORT;
